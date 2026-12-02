@@ -1,86 +1,89 @@
-# Run 2026-10-30_383a5e2a568e
+# Run 2026-12-01_383a5e2a568e
 
-- **data_as_of:** 2026-10-30 (the panel's last completed session, not today)
+- **data_as_of:** 2026-12-01 (the panel's last completed session, not today)
 - **signal_version:** `383a5e2a568e` (price-only v4 composite)
-- **universe funnel:** 5798 scorable → 2692 after price/liquidity floors → 539 after the volatility gate
-- **watchlist:** 28 names (8 entered, 20 held, 5 exited)
+- **universe funnel:** 5799 scorable → 2641 after price/liquidity floors → 529 after the volatility gate
+- **watchlist:** 28 names (9 entered, 19 held, 9 exited)
 
 ## BUY candidates
 
 | rank | ticker | score | price | %52w high | max DD 12m | why it ranks |
 |---|---|---|---|---|---|---|
-| 11 | **ENTG** | +2.830 | 154.39 | 0.839 | -0.418 | near its 52-week high (+0.63); shallow 12m drawdown (+0.61); liquid (+0.55); persistently above its 200-day average (+0.34) |
-| 17 | **OKTA** | +2.657 | 208.24 | 0.897 | -0.331 | shallow 12m drawdown (+0.89); near its 52-week high (+0.75); liquid (+0.63); healthy 3-year trend (+0.54) |
-| 19 | **TWST** | +2.568 | 152.78 | 0.745 | -0.352 | shallow 12m drawdown (+0.84); 3-year move overextended (-0.66); liquid (+0.55); healthy 3-year trend (+0.54) |
-| 20 | **FIGS** | +2.542 | 21.31 | 0.988 | -0.460 | near its 52-week high (+0.95); healthy 3-year trend (+0.54); shallow 12m drawdown (+0.45); persistently above its 200-day average (+0.31) |
-| 21 | **RXO** | +2.494 | 27.49 | 0.938 | -0.409 | near its 52-week high (+0.84); shallow 12m drawdown (+0.66); return skew (+0.48); liquid (+0.19) |
-| 22 | **COHU** | +2.494 | 50.79 | 0.687 | -0.468 | return skew (+0.51); persistently above its 200-day average (+0.46); shallow 12m drawdown (+0.43); 12-month momentum (skipping last month) (+0.42) |
-| 24 | **RVMD** | +2.424 | 191.31 | 0.865 | -0.250 | shallow 12m drawdown (+0.99); near its 52-week high (+0.68); 3-year move overextended (-0.65); return skew (-0.64) |
-| 25 | **VSXY** | +2.397 | 96.62 | 0.966 | -0.356 | near its 52-week high (+0.90); shallow 12m drawdown (+0.83); return skew (-0.62); healthy 3-year trend (+0.54) |
+| 9 | **MPWR** | +2.948 | 1315.85 | 0.779 | -0.330 | shallow 12m drawdown (+0.91); liquid (+0.66); near its 52-week high (+0.57); persistently above its 200-day average (+0.31) |
+| 10 | **ASX** | +2.943 | 33.27 | 0.699 | -0.448 | shallow 12m drawdown (+0.59); healthy 3-year trend (+0.57); liquid (+0.52); 3-year move overextended (-0.48) |
+| 12 | **HPE** | +2.885 | 44.65 | 0.608 | -0.453 | liquid (+0.66); shallow 12m drawdown (+0.58); healthy 3-year trend (+0.57); 12-month momentum (skipping last month) (+0.39) |
+| 16 | **TNGX** | +2.689 | 26.17 | 0.795 | -0.366 | shallow 12m drawdown (+0.84); near its 52-week high (+0.64); healthy 3-year trend (+0.57); return skew (-0.56) |
+| 17 | **AYA** | +2.688 | 22.03 | 0.725 | -0.428 | shallow 12m drawdown (+0.66); healthy 3-year trend (+0.57); near its 52-week high (+0.47); persistently above its 200-day average (+0.46) |
+| 19 | **ATEX** | +2.643 | 95.98 | 0.887 | -0.377 | shallow 12m drawdown (+0.81); near its 52-week high (+0.74); healthy 3-year trend (+0.57); 12-month momentum (skipping last month) (+0.48) |
+| 21 | **LSCC** | +2.542 | 114.41 | 0.737 | -0.401 | shallow 12m drawdown (+0.75); near its 52-week high (+0.49); liquid (+0.49); persistently above its 200-day average (+0.34) |
+| 23 | **XNCR** | +2.503 | 39.98 | 1.000 | -0.426 | near its 52-week high (+0.97); shallow 12m drawdown (+0.68); 12-month momentum (skipping last month) (+0.36); persistently above its 200-day average (+0.34) |
+| 24 | **ADPT** | +2.461 | 30.89 | 1.000 | -0.355 | near its 52-week high (+0.97); shallow 12m drawdown (+0.86); 3-year move overextended (-0.63); healthy 3-year trend (+0.57) |
 
 ## SELL / EXIT signals
 
 | ticker | reason | detail | rank prev → now |
 |---|---|---|---|
-| **UMC** | `TREND_BREAK` | price -2.2% vs its 200-day average, having been above it at the previous run | 5 → 23 |
-| **SSRM** | `TREND_BREAK` | price -12.7% vs its 200-day average, having been above it at the previous run | 9 → 30 |
-| **IOVA** | `RANK_DECAY` | rank 68 past the carry buffer of 50 | 12 → 68 |
-| **INTC** | `TREND_BREAK` | price -24.3% vs its 200-day average, having been above it at the previous run | 13 → 46 |
-| **TGB** | `TREND_BREAK` | price -3.6% vs its 200-day average, having been above it at the previous run | 22 → 32 |
+| **TER** | `RANK_DECAY` | rank 52 past the carry buffer of 50 | 5 → 52 |
+| **AMD** | `TREND_BREAK` | price -1.9% vs its 200-day average, having been above it at the previous run | 3 → 1 |
+| **SMTC** | `TREND_BREAK` | price -19.5% vs its 200-day average, having been above it at the previous run | 15 → 70 |
+| **MU** | `TREND_BREAK` | price -11.5% vs its 200-day average, having been above it at the previous run | 12 → 46 |
+| **LITE** | `TREND_BREAK` | price -32.4% vs its 200-day average, having been above it at the previous run | 14 → 95 |
+| **TWLO** | `TREND_BREAK` | price -4.8% vs its 200-day average, having been above it at the previous run | 29 → 32 |
+| **FORM** | `RANK_DECAY` | rank 103 past the carry buffer of 50 | 49 → 103 |
+| **LRCX** | `RANK_DECAY` | rank 81 past the carry buffer of 50 | 41 → 81 |
+| **COHU** | `TREND_BREAK` | price -14.7% vs its 200-day average, having been above it at the previous run | 22 → 63 |
 
 ## Held
 
 | rank | ticker | rank change | runs held | score |
 |---|---|---|---|---|
-| 1 | **PBF** | +1 | 2 | +3.397 |
-| 2 | **P** | +2 | 2 | +3.356 |
-| 3 | **AMD** | +0 | 2 | +3.338 |
-| 4 | **TXG** | +2 | 2 | +3.245 |
-| 5 | **TER** | -4 | 2 | +3.241 |
-| 6 | **MTSI** | +2 | 2 | +3.019 |
-| 7 | **RNG** | +13 | 2 | +2.998 |
-| 8 | **NET** | -1 | 2 | +2.990 |
-| 9 | **RLAY** | +9 | 2 | +2.949 |
-| 10 | **MRNA** | +6 | 2 | +2.932 |
-| 12 | **MU** | +2 | 2 | +2.798 |
-| 13 | **SANM** | -3 | 2 | +2.714 |
-| 14 | **LITE** | +5 | 2 | +2.708 |
-| 15 | **SMTC** | -4 | 2 | +2.697 |
-| 16 | **SYRE** | +8 | 2 | +2.660 |
-| 18 | **VSAT** | -1 | 2 | +2.627 |
-| 29 | **TWLO** | -8 | 2 | +2.337 |
-| 35 | **ZETA** | -20 | 2 | +2.257 |
-| 41 | **LRCX** | -16 | 2 | +2.164 |
-| 49 | **FORM** | -26 | 2 | +2.050 |
+| 2 | **NET** | +6 | 3 | +3.304 |
+| 3 | **MRNA** | +7 | 3 | +3.300 |
+| 4 | **VSAT** | +14 | 3 | +3.109 |
+| 5 | **RLAY** | +4 | 3 | +3.086 |
+| 6 | **ZETA** | +29 | 3 | +3.070 |
+| 7 | **P** | -5 | 3 | +3.017 |
+| 8 | **ENTG** | +3 | 2 | +2.967 |
+| 11 | **OKTA** | +6 | 2 | +2.901 |
+| 13 | **PBF** | -12 | 3 | +2.843 |
+| 14 | **FIGS** | +6 | 2 | +2.770 |
+| 15 | **SYRE** | +1 | 3 | +2.763 |
+| 18 | **RNG** | -11 | 3 | +2.647 |
+| 20 | **TXG** | -16 | 3 | +2.600 |
+| 22 | **RXO** | -1 | 2 | +2.536 |
+| 25 | **RVMD** | -1 | 2 | +2.382 |
+| 30 | **VSXY** | -5 | 2 | +2.321 |
+| 38 | **MTSI** | -32 | 3 | +2.188 |
+| 43 | **TWST** | -24 | 2 | +2.127 |
+| 45 | **SANM** | -32 | 3 | +2.078 |
 
 ## Diagnostics
 
 ```json
 {
   "coverage": {
-    "tickers_in_panel": 6924,
-    "scorable": 5798,
-    "short_history": 1126,
+    "tickers_in_panel": 6886,
+    "scorable": 5799,
+    "short_history": 1087,
     "min_sessions": 273,
-    "have_3y_for_mom36": 5050
+    "have_3y_for_mom36": 5027
   },
   "pct_of_52w_high_vs_max_dd_12m": {
-    "n": 5798,
-    "pearson": 0.9277,
-    "spearman": 0.8819,
+    "n": 5799,
+    "pearson": 0.9394,
+    "spearman": 0.9005,
     "note": "both carry weight 1.0 in PRICE_W. Reported, not acted on: collapsing a factor would change the signal, which CLOUD-RULES.md \u00a75 forbids a session from doing to improve a result."
   },
-  "corporate_actions_in_panel": 60866,
+  "corporate_actions_in_panel": 60861,
   "feed": {
     "feed": "yahoo_chart",
-    "requested": 7144,
-    "attempted": 7144,
+    "requested": 7105,
+    "attempted": 7105,
     "status_counts": {
-      "ok": 7143,
-      "granularity": 1
+      "ok": 7105
     },
-    "wall_seconds": 127.6,
-    "requests_per_second": 56.0,
+    "wall_seconds": 117.1,
+    "requests_per_second": 60.7,
     "stopped_early": false
   }
 }
